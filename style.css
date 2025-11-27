@@ -1,0 +1,84 @@
+@import url('fonts.googleapis.com');
+
+* {
+    outline: 0px solid red;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+}
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #1f2937;
+    color: white;
+    font-family: 'Roboto', sans-serif;
+}
+
+.logo {
+    font-size: 24px;
+    margin-left: 100px;
+}
+
+ul {
+    list-style-type: none;
+    display: flex;
+    gap: 50px;
+    margin-right: 250px;
+    font-size: 18px;
+    color: #e5e7eb;
+}
+
+.header {
+    display: flex;
+    justify-content: center;
+    background-color: #1f2937;
+    color: white;
+}
+
+.header-main {
+    font-size: 48px;
+}
+
+.header-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 400px;
+    flex-wrap: wrap;
+    max-width: 450px;
+    font-family: 'Roboto', sans-serif;
+    margin-right: 15px;
+}
+
+.placeholder {
+    margin-top: auto;
+    margin-bottom: auto;
+    padding: 100px 140px;
+    background-color: grey;
+}
+
+.header-content h1 {
+    margin-bottom: 2px;
+    font-weight: 900;
+}
+
+.header-content p {
+    margin-top: 2px;
+    margin-bottom: 12px;
+    font-size: 18px;    
+
+}
+
+.header-content button {
+    border-radius: 5px;
+    font-size: 17px;
+    border: none;
+    padding: 8px 25px;
+    background-color: #3882f6;
+    color: white;
+    font-weight: bold;
+}
