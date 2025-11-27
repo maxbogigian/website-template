@@ -1,7 +1,5 @@
-@import url('fonts.googleapis.com');
-
 * {
-    outline:  0px solid red;
+    outline:  px solid red;
     font-family: 'Roboto', sans-serif;
 }
 
@@ -161,4 +159,67 @@ ul {
     font-size: 24px;
     font-weight: bold;
     margin-right: 200px;
+}
+
+/*starting the action section here*/
+
+.action {
+    border-radius: 10px;
+    border: 3px solid #3882f6;
+    width: 900px;
+    height: 130px;
+    display: flex;
+    justify-content: space-around;
+    background-color: #3882f6;
+}
+
+.action-content {
+    min-height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.action-button {
+    display: flex;
+    align-items: center;
+}
+
+.action-button button {
+    border-radius: 5px;
+    border: solid 2px white;
+    color: #f9faf8;
+    background-color: #3882f6;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 5px 12px;
+}
+
+.text h1 {
+    color: white;
+    font-size: 28px;
+    margin: 3px;
+}
+
+.text p {
+    color: #e5e7eb;
+    margin: 0;
+}
+
+/*onto the footer*/
+
+.footer {
+    display: flex;
+    background-color: #1f2937;
+    min-height: 100px;
+    justify-content: center;
+    align-items: center;
+    color: #f9faf8;
+    font-size: 18px;
 }
