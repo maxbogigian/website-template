@@ -1,7 +1,7 @@
 @import url('fonts.googleapis.com');
 
 * {
-    outline: 1px solid red;
+    outline:  0px solid red;
     font-family: 'Roboto', sans-serif;
 }
 
@@ -91,7 +91,7 @@ ul {
 .info {
     display:flex;
     flex-direction: column;
-    min-height: 300px;
+    min-height: 470px;
     margin: 0;
 }
 
@@ -111,7 +111,7 @@ ul {
 }
 
 .mini-box {
-    padding: 80px 80px;
+    height: 170px;
     border: 3px solid #3882f6;
     border-radius: 20px;
 }
@@ -120,8 +120,45 @@ ul {
     flex-wrap: wrap;
     text-align: center;
     color: rgb(82, 81, 81);
+    font-size: 16px;
 }
 
 .box {
-    width: 150px;
+    width: 180px;
+}
+
+.info-main {
+    margin-top: 40px;
+}
+
+/*quote section*/
+
+.quote {
+    background-color: #e5e7eb;
+    margin: 0;
+    min-height: 430px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.quote-main {
+        font-size: 36px;
+        font-weight: 300;
+        color: #1f2937;
+        margin-left: 150px;
+        margin-right: 150px;
+        margin-bottom: -10px;
+}
+
+.credit-box {
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 12px;
+    padding: 0;
+    flex-direction: row;
+    font-size: 24px;
+    font-weight: bold;
+    margin-right: 200px;
 }
